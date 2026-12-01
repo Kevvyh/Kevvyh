@@ -11,7 +11,7 @@
 
 <p align="center">
   💻 <b>Sobre mí:</b><br>
-  Cursando el <b>segundo semestre</b> y aprendiendo las bases de la programación y la lógica.
+  Cursando el <b>primer año</b> y aprendiendo las bases de la programación y la lógica.
 </p>
 
 <p align="center">
