@@ -1,45 +1,67 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy Kevin Inalaf
-
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXB5ZWh4Z2N1aG1hZGczaWQxNHNzaXUxdmRtOWN3anl0ZGc1dml6aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/0w3iAc8YzuAC4uSpwz/giphy.gif" width="180">
-
-### 🎓 Estudiante de Ingeniería Civil en Informática
-**Universidad Católica de Temuco (UCT)** · 📍 Rancagua, Chile
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,100:6B6B6B&height=200&section=header&text=Kevin%20Inalaf&fontSize=60&fontColor=0d0d0d&fontAlignY=38&desc=Ingenier%C3%ADa%20Civil%20en%20Inform%C3%A1tica%20%7C%20UCT&descAlignY=60&descSize=18" width="100%" alt="Kevin Inalaf">
 
 </div>
 
 ---
 
-## Sobre mí
+## `> whoami`
 
-Estudio Ingeniería Civil en Informática porque siempre me gustaron los videojuegos y la tecnología me llamó la atención desde el principio. Quería poder crear algo que yo mismo necesite y saber cómo hacerlo.
+```bash
+kevin@uct:~$ whoami
+Kevin Inalaf · Ingeniería Civil en Informática · UCT · Rancagua, Chile
 
-Lo que más disfruto al programar es **entender el porqué** de las cosas y ver algo funcionando que justifique todo el esfuerzo. Me motiva la idea de ayudar a alguien que necesite entender algo, o de crear un software que le facilite una tarea.
+kevin@uct:~$ cat sobre_mi.txt
+Primer año. Elegí la carrera por los videojuegos y por querer crear algo
+que yo necesite. Me gusta entender el porqué, ver algo funcionando y hacer
+software que le facilite una tarea a alguien. Lo que más me llama la
+atención es el backend.
 
-Por el momento de lo que he llegado a ver en la universidad y entender un poco, me gusta mas el backend.
+kevin@uct:~$ ls hobbies/
+videojuegos/  rocket_league/  musica/  ejercicio/  viajar/
+```
 
-Fuera del código me gusta jugar videojuegos (sobre todo Rocket League 🚗⚽), escuchar música, hacer ejercicio y viajar para conocer lugares nuevos.
-
-
-## Tecnologías
-
-- **Lenguaje:** Python
-- **Backend:** FastAPI, SQLAlchemy, JWT, Docker
-- **Bases de datos:** PostgreSQL, MySQL, SQLite
-- **Frontend:** React, HTML, CSS, JavaScript
-- **Herramientas:** Git, GitHub
-
-## Contacto
-
-📧 kvn.inalaf@proton.me · kinalaf2026@alu.uct.cl
-
----
+## `> stack --aprendiendo`
 
 <div align="center">
 
-## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="30"> Mis estadísticas de GitHub
+![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=898989)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d0d0d?style=for-the-badge&logo=fastapi&logoColor=898989)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0d0d0d?style=for-the-badge&logo=sqlalchemy&logoColor=898989)
+![JWT](https://img.shields.io/badge/JWT-0d0d0d?style=for-the-badge&logo=jsonwebtokens&logoColor=898989)
+![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=898989)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kevvyh&theme=material-palenight)](https://git.io/streak-stats)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=898989)
+![MySQL](https://img.shields.io/badge/MySQL-0d0d0d?style=for-the-badge&logo=mysql&logoColor=898989)
+![SQLite](https://img.shields.io/badge/SQLite-0d0d0d?style=for-the-badge&logo=sqlite&logoColor=898989)
+
+![React](https://img.shields.io/badge/React-0d0d0d?style=for-the-badge&logo=react&logoColor=898989)
+![HTML5](https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=898989)
+![CSS3](https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css3&logoColor=898989)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=898989)
+
+![Git](https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=898989)
+![GitHub](https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=898989)
+
+</div>
+
+## `> stats --github`
+
+<div align="center">
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kevvyh&background=0d0d0d&border=F5F5F5&stroke=F5F5F5&ring=898989&fire=898989&currStreakNum=E6E6E6&sideNums=E6E6E6&currStreakLabel=898989&sideLabels=898989&dates=8A8A8A)](https://git.io/streak-stats)
+
+</div>
+
+## `> contacto`
+
+<div align="center">
+
+[![Correo personal](https://img.shields.io/badge/kvn.inalaf@proton.me-0d0d0d?style=for-the-badge&logo=protonmail&logoColor=898989)](mailto:kvn.inalaf@proton.me)
+[![Correo UCT](https://img.shields.io/badge/kinalaf2026@alu.uct.cl-0d0d0d?style=for-the-badge&logo=gmail&logoColor=898989)](mailto:kinalaf2026@alu.uct.cl)
+[![Instagram](https://img.shields.io/badge/kvvyhn-0d0d0d?style=for-the-badge&logo=instagram&logoColor=898989)](https://www.instagram.com/kvvyhn/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B6B6B,100:FFFFFF&height=100&section=footer" width="100%" alt="">
 
 </div>
